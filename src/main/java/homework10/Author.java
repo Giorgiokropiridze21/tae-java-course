@@ -11,7 +11,7 @@ import java.lang.annotation.Target;
 @Target(ElementType.METHOD)
 
 
-public @interface AuthorAnnotation {
+public @interface Author {
     String name();
     String date() default "unknown";
 }
